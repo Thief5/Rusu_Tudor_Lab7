@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("RusuTudorLab7")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+3f8e2d8f3d2e3adc6525245991dc90dcadddc0d5")]
 [assembly: System.Reflection.AssemblyProductAttribute("RusuTudorLab7")]
 [assembly: System.Reflection.AssemblyTitleAttribute("RusuTudorLab7")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

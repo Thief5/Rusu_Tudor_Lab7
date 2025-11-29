@@ -49,7 +49,10 @@
 /Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/Microsoft.Maui.dll
 /Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/Microsoft.Maui.Essentials.dll
 /Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/Microsoft.Maui.Graphics.dll
+/Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/Newtonsoft.Json.dll
 /Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/SQLite-net.dll
+/Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/SQLiteNetExtensions.dll
+/Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/SQLiteNetExtensionsAsync.dll
 /Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/SQLitePCLRaw.batteries_v2.dll
 /Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/SQLitePCLRaw.core.dll
 /Users/rusutudor/RiderProjects/RusuTudorLab7/RusuTudorLab7/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/publish/../RusuTudorLab7.app/Contents/MonoBundle/SQLitePCLRaw.provider.e_sqlite3.dll
