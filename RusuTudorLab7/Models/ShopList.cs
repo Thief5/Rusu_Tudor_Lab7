@@ -1,4 +1,5 @@
 using SQLite;
+using SQLiteNetExtensions.Attributes;
 
 namespace RusuTudorLab7.Models
 {
@@ -11,5 +12,9 @@ namespace RusuTudorLab7.Models
         public string Description { get; set; }
 
         public DateTime Date { get; set; }
+
+        // Cheia straina catre Shop
+        [ForeignKey(typeof(Shop))]
+        public int ShopID { get; set; }
     }
 }

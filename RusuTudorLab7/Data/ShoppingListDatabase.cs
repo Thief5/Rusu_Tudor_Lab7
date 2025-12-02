@@ -11,9 +11,10 @@ namespace RusuTudorLab7.Data
         {
             _database = new SQLiteAsyncConnection(dbPath);
             _database.CreateTableAsync<ShopList>().Wait();
-            // Tabele noi
             _database.CreateTableAsync<Product>().Wait();
             _database.CreateTableAsync<ListProduct>().Wait();
+            // Tabelul nou pentru Laborator 10
+            _database.CreateTableAsync<Shop>().Wait();
         }
 
         // --- ShopList Operations ---
@@ -46,7 +47,7 @@ namespace RusuTudorLab7.Data
             return _database.DeleteAsync(slist);
         }
 
-        // --- Product Operations (NOI) ---
+        // --- Product Operations ---
         public Task<int> SaveProductAsync(Product product)
         {
             if (product.ID != 0)
@@ -69,7 +70,7 @@ namespace RusuTudorLab7.Data
             return _database.Table<Product>().ToListAsync();
         }
 
-        // --- ListProduct Operations (NOI) ---
+        // --- ListProduct Operations ---
         public Task<int> SaveListProductAsync(ListProduct listp)
         {
             if (listp.ID != 0)
@@ -91,7 +92,6 @@ namespace RusuTudorLab7.Data
                 shoplistid);
         }
 
-        // --- Metoda MUTATĂ CORECT ÎN INTERIORUL CLASEI ---
         public async Task<int> DeleteListProductAsync(int shoplistid, int productid)
         {
             var lp = await _database.Table<ListProduct>()
@@ -104,5 +104,29 @@ namespace RusuTudorLab7.Data
             }
             return 0;
         }
-    } 
-} 
+
+        // --- SHOP Operations (NOI pentru Lab 10) ---
+        public Task<List<Shop>> GetShopsAsync()
+        {
+            return _database.Table<Shop>().ToListAsync();
+        }
+
+        public Task<int> SaveShopAsync(Shop shop)
+        {
+            if (shop.ID != 0)
+            {
+                return _database.UpdateAsync(shop);
+            }
+            else
+            {
+                return _database.InsertAsync(shop);
+            }
+        }
+
+        // Metodă necesară pentru Sarcina de Laborator (Tema)
+        public Task<int> DeleteShopAsync(Shop shop)
+        {
+            return _database.DeleteAsync(shop);
+        }
+    }
+}

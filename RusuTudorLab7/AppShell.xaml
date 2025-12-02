@@ -8,6 +8,10 @@
     <FlyoutItem Title="Shopping Lists" Icon="shop_list.jpg">
         <ShellContent ContentTemplate="{DataTemplate local:ListEntryPage}" />
     </FlyoutItem>
+    
+    <FlyoutItem Title="My Shops" Icon="shop_list.jpg">
+        <ShellContent ContentTemplate="{DataTemplate local:ShopEntryPage}" />
+    </FlyoutItem>
 
     <FlyoutItem Title="Home" Icon="dotnet_bot.png">
         <ShellContent ContentTemplate="{DataTemplate local:MainPage}" />
